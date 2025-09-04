@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Evaluation</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Team Info Section -->
+    <div class="team-header">
+        <h2 id="team-name">Loading...</h2>
+        <p id="team-members">Team Members: -</p>
+        <p id="team-project">Project: -</p>
+    </div>
+
+    <!-- Evaluation Criteria -->
+    <div id="problem-understanding" class="criteria-section">
+        <h3>Problem Understanding (1-10)</h3>
+        <!-- Score buttons will be added by JavaScript -->
+    </div>
+
+    <div id="creativity-innovation" class="criteria-section">
+        <h3>Creativity and Innovation (1-10)</h3>
+    </div>
+
+    <div id="feasibility-impact" class="criteria-section">
+        <h3>Feasibility and Impact (1-10)</h3>
+    </div>
+
+    <div id="presentation-teamwork" class="criteria-section">
+        <h3>Presentation and Teamwork (1-20)</h3>
+    </div>
+
+    <div id="technical-implementation" class="criteria-section">
+        <h3>Technical Implementation (1-10)</h3>
+    </div>
+
+    <!-- Feedback Section -->
+    <div class="feedback-section">
+        <h3>Feedback</h3>
+        <textarea id="feedback-textarea" placeholder="Enter your feedback..."></textarea>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+        <button id="save-btn">Save Draft</button>
+        <button id="submit-btn" disabled>Select All Scores to Submit</button>
+    </div>
+
+    <!-- Include JavaScript files -->
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/evaluation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
