@@ -10,7 +10,8 @@ import {
   Dimensions,
 } from 'react-native';
 import OnboardingScreens from './src/components/screens/OnboardingScreens';
-import RoleSelection from './src/components/screens/RoleSelection';
+import RoleSelection from "./src/components/screens/RoleSelection";
+
 import JudgeDashboard from './src/components/screens/JudgeDashboard'; // New component
 
 const { width, height } = Dimensions.get('window');
